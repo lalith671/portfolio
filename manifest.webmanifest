@@ -1,0 +1,11 @@
+{
+  "name": "2027 Life Assistant",
+  "short_name": "Life Assist",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#0c1320",
+  "theme_color": "#101827",
+  "description": "Private offline-first personal organiser",
+  "icons": []
+}
